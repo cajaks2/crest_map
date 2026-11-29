@@ -2,6 +2,17 @@
 
 Scripts to pull CCRS crash/party data from data.ca.gov and build an interactive Folium map for Angeles Crest/Forest road corridors.
 
+## License
+
+Crest Map's original source code is licensed under the
+[PolyForm Noncommercial License 1.0.0](LICENSE.md).
+For commercial use outside the license's permissions, contact the copyright holder.
+
+California Highway Patrol [CCRS data](https://data.ca.gov/%40california-highway-patrol/ccrs)
+is public domain. The OpenStreetMap road geometry
+is available under the [Open Database License](https://www.openstreetmap.org/copyright).
+Third-party assets and services are subject to their own terms.
+
 ## Requirements
 - Python 3.10+ recommended
 - Packages: `pandas`, `folium`, `numpy`
